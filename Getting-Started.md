@@ -9,7 +9,7 @@ We can now install Discord.NET using NuGet. In the top tool bar select "Tools". 
 
 ![](https://cdn.discordapp.com/attachments/756953114065633321/756959369278521484/unknown.png)
 
-In the top right, make sure you have the Packet Source set to "All".
+In the top right, make sure you have the Package Source set to "All".
 
 ![](https://cdn.discordapp.com/attachments/756953114065633321/756959820824838204/unknown.png)
 
