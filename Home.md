@@ -1,4 +1,4 @@
 Welcome!
 
-- [Getting Started](#GettingStarted)
+- [Getting Started](#Getting-Started)
   * [Installation](#Installation)
