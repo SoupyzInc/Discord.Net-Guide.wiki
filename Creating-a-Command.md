@@ -1,1 +1,1 @@
-give us a bit^tm
+give us a bit<sup>tm</sup>
