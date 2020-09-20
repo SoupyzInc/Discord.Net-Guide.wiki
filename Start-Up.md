@@ -20,9 +20,9 @@ Open your Visual Studio project and in `StartUp.cs` on line 92 in the quotations
 
 Ex.
 
-`string token = System.IO.File.ReadAllText(@"\token.txt"); //Grab token from text file.`
+`string token = System.IO.File.ReadAllText(@"\token.txt");`
 
 Should become
 
-`string token = System.IO.File.ReadAllText(@"C:\Users\user\source\repos\ExampleBot\token.txt"); //Grab token from text file.`
+`string token = System.IO.File.ReadAllText(@"C:\Users\user\source\repos\ExampleBot\token.txt");`
 
