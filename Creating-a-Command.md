@@ -1,1 +1,1 @@
-give us a bit<sup>tm</sup>
+Coming Soon™.
