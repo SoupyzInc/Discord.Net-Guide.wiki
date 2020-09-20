@@ -14,4 +14,4 @@ Make sure to delete the `.sln` part of the path:
 
 You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder in this repository into the project solutions folder.
 
-Open `token.txt` and replace "Copy paste your token here." with your Bot Token. (Note: your bot token is like your bot's password. Do not share this with anyone.) 
+Open `token.txt` and replace "Copy paste your token here." with your Bot Token. (Note: your bot token is like your bot's password. Do not share this with anyone.) You can get your bot token from the [Discord Developer Portal](https://discord.com/developers/applications).
