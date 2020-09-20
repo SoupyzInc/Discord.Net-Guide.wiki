@@ -1,1 +1,17 @@
-Coming Soon™.
+# Disclaimer
+I do not consider my self qualified enough to explain the start up file in detail. If you wish to know how it works, you can go to the [Official Discord.Net Documentation](https://discord.foxbot.me/stable/guides/getting_started/first-bot.html) to read up on it. If you feel that you are qualified enough to talk about it, then please add it here!
+
+# Setting up the StartUp file
+Launch Visual Studio and right click on your solution. Hit "Copy Path". In File Explorer paste the path into the middle search bar.
+
+![](https://cdn.discordapp.com/attachments/756953114065633321/757376959004016680/file_explorer_edit.png)
+
+Make sure to delete the `.sln` part of the path:
+
+❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln`
+
+✔️ Right - `C:\Users\user\source\repos\ExampleBot`
+
+You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder in this repository into the project solutions folder.
+
+Open `token.txt` and replace "
