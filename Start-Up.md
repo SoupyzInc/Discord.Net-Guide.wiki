@@ -8,9 +8,9 @@ Launch Visual Studio and right click on your solution. Hit "Copy Path". In File 
 
 Make sure to delete the `.sln` part of the path:
 
-❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln`
+❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln` //This will end up opening the `.sln` file.
 
-✔️ Right - `C:\Users\user\source\repos\ExampleBot`
+✔️ Right - `C:\Users\user\source\repos\ExampleBot` //This will open the project solutions folder.
 
 You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder in this repository into the project solutions folder.
 
