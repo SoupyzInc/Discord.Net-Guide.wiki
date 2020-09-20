@@ -8,6 +8,6 @@
 [Start Up](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up)
 
 # Advanced
-## [Raspberry Pi Hosting](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Hosting-on-a-Raspberry-Pi)
+## [Raspberry Pi Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
 
-[The Easy Way](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Hosting-on-a-Raspberry-Pi#the-dumb-way)
+[The Easy Way](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#The-Easy-Way)
