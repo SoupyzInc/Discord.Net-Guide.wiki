@@ -1,3 +1,5 @@
+# [Home](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Home)
+
 # Beginner
 ## [Getting Started](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started)
 
