@@ -8,6 +8,7 @@
 [Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#Creating-A-Bot)
 
 [Start Up](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up)
+[Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-a-Command)
 
 # Advanced
 ## [Raspberry Pi Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
