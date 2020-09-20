@@ -11,3 +11,5 @@
 ## [Raspberry Pi Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
 
 [The Easy Way](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#The-Easy-Way)
+
+[The Hard Way](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#the-hard-way)
