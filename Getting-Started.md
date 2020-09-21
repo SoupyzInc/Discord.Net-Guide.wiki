@@ -27,5 +27,3 @@ Now we can add the bot to your server. You must have the `Manage Server` permiss
 ![](https://cdn.discordapp.com/attachments/756953114065633321/756970209503477908/unknown.png)
 
 Copy the link and open it. You should see the option to invite the bot to any server where you have the `Manage Server` permission. Invite the bot to the server you intend to use/test it on. 
-
-We are now ready to finally begin coding our bot!
