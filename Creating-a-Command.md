@@ -70,6 +70,6 @@ public async Task TestCommand()
     await ReplyAsync("This is a test reply");
 }
 ```
-Congratulations! If you start your bot and run the command with your prefix, you will find that the bot responds with "This is a test reply".
+Congratulations! If you run your bot and send the command with your prefix, you will find that the bot responds with "This is a test reply".
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/TestCommandResult.PNG)
