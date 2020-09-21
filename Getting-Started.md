@@ -7,15 +7,15 @@ A new screen will pop up asking you to configure your project. Here you can rena
 
 We can now install Discord.NET using NuGet. In the top tool bar select "Tools". Then under "NuGet Package Manager", hit "Manage NuGet Packages for Solution...".
 
-![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/%5BInstallation%5DNuGetManager.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/NuGetManager.png)
 
 In the top right, make sure you have the Package Source set to "All".
 
-![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/%5BInstallation%5DPackageSource.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/PackageSource.png)
 
 Under the "Browse" tab, search for and install "Discord.NET". Make sure the "Project" box is ticked.
 
-![](https://cdn.discordapp.com/attachments/756953114065633321/756960647224492163/Screenshot_446.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/NuGetInstaller.png)
 
 Our Visual Studio Project should now be set up. We can now begin to make the actual bot.
 
