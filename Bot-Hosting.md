@@ -1,4 +1,4 @@
-# The Easy Way
+# Linux Executable
 This method will just build a Linux executable application of your C# code. You can then run this Linux executable on your Raspberry Pi. Note that this method allows you to take any C# project and run it on any Linux machine.
 
 ## How to Run a .NET Core App on Linux
@@ -11,5 +11,8 @@ This method will just build a Linux executable application of your C# code. You 
 7. Run `chmod +x ./AppName` (replace"AppName" with the name of your application).
 8. Run `./AppName` (replace "AppName" with the name of your application).
 
-# The Hard Way
+# Windows Executable
+Coming Soon™.
+
+# Raspberry Pi SSH
 If having to move files and interacting with your Raspberry Pi sounds like too much work, there is an alternative solution. I have not used this method my self, so I cannot speak on how to do it or how well it works. However, if I had to choose a tutorial I would pick [this](https://www.gngrninja.com/code/2019/3/7/c-discord-bot-on-raspberry-pi-setting-things-up#started) one by Ginja.
