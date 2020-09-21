@@ -7,7 +7,7 @@ A new screen will pop up asking you to configure your project. Here you can rena
 
 We can now install Discord.NET using NuGet. In the top tool bar select "Tools". Then under "NuGet Package Manager", hit "Manage NuGet Packages for Solution...".
 
-![](https://cdn.discordapp.com/attachments/756953114065633321/756959369278521484/unknown.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/%5BInstallation%5DNuGetManager.png)
 
 In the top right, make sure you have the Package Source set to "All".
 
