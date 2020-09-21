@@ -12,7 +12,7 @@ This method will just build a Linux executable application of your C# code. You 
 8. Run `./AppName` (replace "AppName" with the name of your application).
 
 # Windows Executable
-Navigate to your project solutions folder. Under the folders `bin/Debug/netcoreappX.X`, you be able to find a Windows executable of your project. If you plan to run your bot without editing the code, you should just run this executable file. It is significantly easier to run the executable file, rather than opening Visual Studio and running the project.
+Navigate to your project solutions folder. In your project folder, under the folders `bin/Debug/netcoreappX.X`, you be able to find a Windows executable of your project. If you plan to run your bot without editing the code, you should just run this executable file. It is significantly easier to run the executable file, rather than opening Visual Studio and running the project.
 
 # Raspberry Pi SSH
 If having to move files and interacting with your Raspberry Pi sounds like too much work, there is an alternative solution. I have not used this method my self, so I cannot speak on how to do it or how well it works. However, if I had to choose a tutorial I would pick [this](https://www.gngrninja.com/code/2019/3/7/c-discord-bot-on-raspberry-pi-setting-things-up#started) one by Ginja.
