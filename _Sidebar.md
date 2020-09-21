@@ -12,7 +12,7 @@
 
 ## [Bot Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
 
-[Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#The-Easy-Way)
+[Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#linux-executable)
 
 [Windows Executable]()
 
