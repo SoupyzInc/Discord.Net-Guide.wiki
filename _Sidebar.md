@@ -2,9 +2,9 @@
 
 ## [Foundation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation)
 
-[Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#installation)
+[Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#installation)
 
-[Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#creating-a-bot)
+[Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#creating-a-bot)
 
 [Start Up](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up)
 
