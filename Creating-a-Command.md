@@ -1,10 +1,10 @@
 # Setup
-Here we will make our first command. This command will be as simple and boring as possible. All it's gonna do is say hi back.
+Here we will begin the creation of our first command, this portion will include file setup.
 <br/><br/>
 
-We will create a separate file for our commands named `Commands.cs`.
+First create a separate file for our commands named `Commands.cs`.
 
-![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/ClassInheritence.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/CommandsPicture.png)
 
 Here we will add our namespaces, these allow us access to methods that we will need to make our commands
 ``` csharp
@@ -18,8 +18,9 @@ using System.Linq;
 
 In our class declaration we need to inherit from `ModuleBase<SocketCommandContext>`
 
-![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/CommandsPicture.png)
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/ClassInheritence.png)
 <br/><br/>
+
 Our file is now set up and should look like the following
 ```csharp
 using Discord;
@@ -60,7 +61,8 @@ public async Task TestCommand()
 }
 ```
 
-Now our enviorment is set up and we can create a quick command that replies with a message when called to test our code
+Now our environment is set up and we can create a quick command that replies with a message when called to test our code
+<br/><br/>
 
 To send a message we will use the `ReplyAsync()` method while running it
 ```csharp
@@ -75,4 +77,6 @@ public async Task TestCommand()
     await ReplyAsync("This is a test reply")
 }
 ```
-Congratulations! If you start your bot 
+Congratulations! If you start your bot and run the command with your prefix you will find that the bot responds with "This is a test reply"
+
+![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/TestCommandResult.PNG)
