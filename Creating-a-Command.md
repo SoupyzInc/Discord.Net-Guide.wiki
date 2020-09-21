@@ -33,9 +33,12 @@ namespace ExampleBot
 # Creating the Command
 We need to define a `Task` for our command to run in. To do this, create a new `public async Task` with the name of your command.
 ```csharp
-public async Task TestCommand()
+public class Commands : ModuleBase<SocketCommandContext>
 {
+    public async Task TestCommand()
+    {
 
+    }
 }
 ```
 
