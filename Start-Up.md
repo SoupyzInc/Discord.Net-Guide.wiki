@@ -26,3 +26,4 @@ Should become
 
 `string token = System.IO.File.ReadAllText(@"C:\Users\user\source\repos\ExampleBot\token.txt");`
 
+Your project should now be fully prepared to begin coding in your commands!
