@@ -1,6 +1,5 @@
 # [Home](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Home)
 
-# Beginner
 ## [Getting Started](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started)
 
 [Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#Installation)
@@ -11,7 +10,6 @@
 
 [Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-a-Command)
 
-# Advanced
 ## [Raspberry Pi Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
 
 [The Easy Way](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#The-Easy-Way)
