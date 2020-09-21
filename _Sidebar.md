@@ -10,10 +10,10 @@
 
 [Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-a-Command)
 
-## [Bot Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting)
+## [Bot Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting)
 
 [Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#linux-executable)
 
-[Windows Executable]()
+[Windows Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#windows-executable)
 
-[Raspberry Pi SSH](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Raspberry-Pi-Hosting#the-hard-way)
+[Raspberry Pi SSH](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#Raspberry-Pi-SSH)
