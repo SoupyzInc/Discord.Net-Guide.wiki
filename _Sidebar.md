@@ -1,10 +1,10 @@
 ## [Home](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Home)
 
-## [Foundation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started)
+## [Foundation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation)
 
-[Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#Installation)
+[Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#installation)
 
-[Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#Creating-A-Bot)
+[Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#creating-a-bot)
 
 [Start Up](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up)
 
@@ -12,8 +12,8 @@
 
 ## [Bot Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting)
 
-[Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#Linux-Executable)
+[Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#linux-executable)
 
-[Windows Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#Windows-Executable)
+[Windows Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#windows-executable)
 
-[Raspberry Pi SSH](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#Raspberry-Pi-SSH)
+[Raspberry Pi SSH](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#raspberry-pi-ssh)
