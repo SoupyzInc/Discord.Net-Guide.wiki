@@ -15,11 +15,12 @@ using Discord.Commands;
 
 In our class declaration we need to inherit from `ModuleBase<SocketCommandContext>`. Our file is now set up and should look like the following.
 ```csharp
-using Discord;
-using Discord.Commands;
 using System;
 using System.Collections.Generic;
+using System.Threading.Tasks;
 using System.Linq;
+using Discord;
+using Discord.Commands;
 
 namespace ExampleBot
 {
@@ -31,7 +32,7 @@ namespace ExampleBot
 ```
 
 # Creating the Command
-We need to define a `Task` for our command to run in. To do this, create a new `public async Task` with the name of your command.
+We need to define a `Task` for our command to run in. To do this, create a new `public async Task` method.
 ```csharp
 public class Commands : ModuleBase<SocketCommandContext>
 {
