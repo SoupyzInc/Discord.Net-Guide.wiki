@@ -13,9 +13,7 @@ using Discord;
 using Discord.Commands;
 ```
 
-In our class declaration we need to inherit from `ModuleBase<SocketCommandContext>`
-
-Our file is now set up and should look like the following.
+In our class declaration we need to inherit from `ModuleBase<SocketCommandContext>`. Our file is now set up and should look like the following.
 ```csharp
 using Discord;
 using Discord.Commands;
@@ -33,12 +31,7 @@ namespace ExampleBot
 ```
 
 # Creating the Command
-To begin creating the command we will first highlight it with a command flag. The `string` content of the flag will be the what the user will type in to call the function (not case sensitive). Later on we will use this flag to change other things like `RunMode`.
-```csharp
-[Command("TestCommand")]
-```
-
-Next we need to define a `Task` for our command to run. To do this create a new `public async Task` with the name of your command.
+We need to define a `Task` for our command to run in. To do this, create a new `public async Task` with the name of your command.
 ```csharp
 public async Task TestCommand()
 {
@@ -46,7 +39,12 @@ public async Task TestCommand()
 }
 ```
 
-The Command block should look like the following.
+Flag your method with `CommandAttribute`. The `string` of the `CommandAttribute` will be the what the user will type in to call the function (not case sensitive). Later on we will can use this flag to change other attributes like `RunMode`.
+```csharp
+[Command("TestCommand")]
+```
+
+The Command block should now look like the following.
 ```csharp
 [Command("TestCommand")]
 public async Task TestCommand()
@@ -55,15 +53,12 @@ public async Task TestCommand()
 }
 ```
 
-Now our environment is set up and we can create a quick command that replies with a message when the user calls the command.
-<br/><br/>
-
-To send a message we will use the `ReplyAsync()` method while running it
+To have our bot send a message we will use the `ReplyAsync()` method.
 ```csharp
 await ReplyAsync("This is a test reply");
 ```
  
-The code should now look like
+The code should now look like the following.
 ```csharp
 [Command("TestCommand")]
 public async Task TestCommand()
@@ -71,6 +66,6 @@ public async Task TestCommand()
     await ReplyAsync("This is a test reply");
 }
 ```
-Congratulations! If you start your bot and run the command with your prefix you will find that the bot responds with "This is a test reply"
+Congratulations! If you start your bot and run the command with your prefix, you will find that the bot responds with "This is a test reply".
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/TestCommandResult.PNG)
