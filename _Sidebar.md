@@ -1,6 +1,6 @@
 ## [Home](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Home)
 
-## [Basics](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started)
+## [Foundation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started)
 
 [Installation](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Getting-Started#Installation)
 
