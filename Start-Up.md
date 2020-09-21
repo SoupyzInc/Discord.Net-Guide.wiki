@@ -10,11 +10,13 @@ Make sure to delete the `.sln` part of the path:
 
 ❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln` //This will end up opening the `.sln` file.
 
-✔️ Right - `C:\Users\user\source\repos\ExampleBot` //This will open the project solutions folder.
+✔️ Correct - `C:\Users\user\source\repos\ExampleBot` //This will open the project solutions folder.
 
-You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder in this repository into the project solutions folder.
+You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder of [this repository](https://github.com/SoupyzInc/Discord.Net-Guide/tree/master/src), into your project solutions folder.
 
-Open `token.txt` and replace "Copy paste your token here." with your Bot Token. (Note: your bot token is like your bot's password. Do not share this with anyone.) You can get your bot token from the [Discord Developer Portal](https://discord.com/developers/applications).
+Open `token.txt` and replace "Copy paste your token here." with your bot yoken. _Note: your bot token is like your bot's password. Do not share this with anyone._ 
+
+You can get your bot token from the [Discord Developer Portal](https://discord.com/developers/applications).
 
 Open your Visual Studio project and in `StartUp.cs` on line 92 in the quotations of ``@""`` put in your file path to the `token.txt` file.
 
