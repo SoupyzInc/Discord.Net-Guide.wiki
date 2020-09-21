@@ -1,5 +1,5 @@
 # Setup
-First create a separate file for our commands named `Commands.cs`.
+Create a separate file for our commands named `Commands.cs`.
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/CreatingACommand/CommandsPicture.png)
 
