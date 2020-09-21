@@ -13,7 +13,7 @@ In the top right, make sure you have the Package Source set to "All".
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/PackageSource.png)
 
-Under the "Browse" tab, search for and install "Discord.NET". Make sure the "Project" box is ticked.
+Under the "Browse" tab, search for and install "Discord.NET". Make sure the "Project" box on the right hand side is ticked.
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/NuGetInstaller.png)
 
