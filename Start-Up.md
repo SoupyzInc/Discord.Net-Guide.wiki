@@ -2,7 +2,7 @@
 I do not consider my self qualified enough to explain the contents of the start up file in detail. If you wish to know how it works, you can go to the [Discord.Net Documentation](https://discord.foxbot.me/stable/guides/getting_started/first-bot.html) to read up on it.
 
 # Setting up the StartUp file
-For those who either already know how it works, or simply do not care, we will now cover how to get the template start up file functioning. Launch Visual Studio and right click on your solution. Hit "Copy Path". In File Explorer paste the path into the directory (Boxed in red).
+We will now cover how to get the template start up file functioning. Launch Visual Studio and right click on your solution. Hit "Copy Path". In File Explorer paste the path into the directory (Boxed in red).
 
 ![](https://cdn.discordapp.com/attachments/756953114065633321/757376959004016680/file_explorer_edit.png)
 
