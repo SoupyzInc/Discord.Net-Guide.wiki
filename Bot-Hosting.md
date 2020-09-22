@@ -18,3 +18,5 @@ I would recommend pinning your `netcoreappX.x`, `repos`, and project solution fo
 
 # Raspberry Pi SSH
 If having to move files and interacting with your Raspberry Pi sounds like too much work, there is an alternative solution. I have not used this method my self, so I cannot speak on how to do it or how well it works. However, if I had to choose a tutorial I would pick [this](https://www.gngrninja.com/code/2019/3/7/c-discord-bot-on-raspberry-pi-setting-things-up#started) one by Ginja.
+
+I'll try to use this method when I get time to set it up.
