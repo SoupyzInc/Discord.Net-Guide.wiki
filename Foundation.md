@@ -5,7 +5,7 @@ Create a project targeting `C# Console App (.NET Core)`, then hit "Next" in the 
 
 A new screen will pop up asking you to configure your project. Here you can rename your project and change where it is saved to. I will rename my project to "ExampleBot". When you have finished configuring your project, hit "Create" in the bottom right.
 
-We can now install Discord.NET using NuGet. In the top tool bar select "Tools". Then under "NuGet Package Manager", hit "Manage NuGet Packages for Solution...".
+We can now install Discord.Net using NuGet. In the top tool bar select "Tools". Then under "NuGet Package Manager", hit "Manage NuGet Packages for Solution...".
 
 ![](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/WikiImages/Installation/NuGetManager.png)
 
