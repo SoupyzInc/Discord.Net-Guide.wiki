@@ -6,11 +6,11 @@ We will now cover how to get the template start up file functioning. Launch Visu
 
 ![](https://cdn.discordapp.com/attachments/756953114065633321/757376959004016680/file_explorer_edit.png)
 
-Make sure to delete the `.sln` part of the path:
+Make sure to remove the `.sln` project from the path:
 
-❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln` //This will end up opening the `.sln` file.
+❌ Wrong - `C:\Users\user\source\repos\ExampleBot\ExampleBot.sln` This will end up opening the `.sln` file.
 
-✔️ Correct - `C:\Users\user\source\repos\ExampleBot` //This will open the project solutions folder.
+✔️ Correct - `C:\Users\user\source\repos\ExampleBot` This will open the project solutions folder.
 
 You should now be inside your project solutions folder. Copy paste `StartUp.cs` and `token.txt` from the `src` folder of [this repository](https://github.com/SoupyzInc/Discord.Net-Guide/tree/master/src) into your project solutions folder.
 
