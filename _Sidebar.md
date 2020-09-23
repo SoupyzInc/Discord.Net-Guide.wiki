@@ -10,6 +10,8 @@
 
 [Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-A-Command)
 
+## [Moderation Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Moderation-Bot)
+
 ## [Bot Hosting](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting)
 
 [Linux Executable](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Bot-Hosting#linux-executable)
