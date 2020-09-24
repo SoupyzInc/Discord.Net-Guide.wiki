@@ -6,7 +6,7 @@
 
 [Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#creating-a-bot)
 
-[Start Up](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up)
+[Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up-File)
 
 [Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-A-Command)
 
