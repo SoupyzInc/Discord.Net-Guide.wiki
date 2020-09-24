@@ -1,5 +1,5 @@
 # Disclaimer
-If you are a contributor of FunkyBot for the Funky Zone server and just need to set up the starter file, go [here](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Start-Up/_edit#template-startup-file). 
+If you are a contributor of FunkyBot for the Funky Zone server and just need to set up the starter file, go [here](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Start-Up#template-startup-file). 
 I do not consider my self qualified enough to explain the contents of the start up file in detail. If you wish to know how it works, you can go to the [Discord.Net Documentation](https://discord.foxbot.me/stable/guides/getting_started/first-bot.html) to read up on it.
 
 # Template StartUp file
