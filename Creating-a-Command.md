@@ -57,7 +57,7 @@ public async Task TestCommand()
 }
 ```
 
-To have our bot send a message we will use the `ReplyAsync()` method.
+To have our bot send a message we will use the [`ReplyAsync()`](https://docs.stillu.cc/api/Discord.Commands.ModuleBase-1.html#Discord_Commands_ModuleBase_1_ReplyAsync_System_String_System_Boolean_Discord_Embed_Discord_RequestOptions_Discord_AllowedMentions_) method.
 ```csharp
 await ReplyAsync("This is a test reply");
 ```
