@@ -1,5 +1,5 @@
 # Linux Executable
-This method will just build a Linux executable application of your C# code. You can then run this Linux executable on your Raspberry Pi. Note that this method allows you to take any C# project and run it on any Linux machine.
+This method will just build a Linux executable application of your C# code. You can then run this Linux executable on your Raspberry Pi. Note that this method allows you to take any C# project and run it on any Linux machine. This method is a little tedious as you must interact with the Raspberry Pi to push changes to the live bot.
 
 ## How to Run a .NET Core App on Linux
 1. Build (Run) your app in Visual Studio.
