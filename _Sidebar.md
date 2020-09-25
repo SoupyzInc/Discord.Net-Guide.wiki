@@ -8,7 +8,7 @@
 
 [Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up-File)
 
-[Creating a Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Creating-A-Command)
+[Hello World Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Hello-World-Command)
 
 ## [Moderation Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Moderation-Bot)
 
