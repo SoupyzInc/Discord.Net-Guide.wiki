@@ -1,6 +1,5 @@
 # Disclaimer
-If you are a contributor of FunkyBot for the Funky Zone server and just need to set up the starter file, go [here](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Start-Up#template-startup-file). 
-I do not consider my self qualified enough to explain the contents of the start up file in detail. If you wish to know how it works, you can go to the [Discord.Net Documentation](https://discord.foxbot.me/stable/guides/getting_started/first-bot.html) to read up on it.
+If you are a contributor of FunkyBot for the Funky Zone server and just need to set up the starter file, go [here](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Start-Up#template-startup-file). In the `StartUp.cs` file are comments that came with the file, and ones that I have added. They give you a general feel for how the start up file works. If you wish to know more, you can go to the [Discord.Net Documentation](https://discord.foxbot.me/docs/guides/concepts/logging.html) to read up on it.
 
 # Template StartUp File
 We will now cover how to get the template start up file functioning. Launch Visual Studio and right click on your solution. Hit "Copy Path". In File Explorer paste the path into the directory (Boxed in red).
