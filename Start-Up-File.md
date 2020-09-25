@@ -1,5 +1,3 @@
-If you are a contributor of FunkyBot for the Funky Zone server and just need to set up the starter file, go [here](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Start-Up-File#template-startup-file). 
-
 In [`StartUp.cs`](https://github.com/SoupyzInc/Discord.Net-Guide/blob/master/src/StartUp.cs) are comments that came with the file, and ones that I have added. They give you a general feel for how the start up file works. You can find the file in the [`src` folder of this repository](https://github.com/SoupyzInc/Discord.Net-Guide/tree/master/src). If you wish to know more, you can go to the [Discord.Net Documentation](https://discord.foxbot.me/docs/guides/concepts/logging.html) to read up on it.
 
 # Template StartUp File
