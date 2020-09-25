@@ -48,7 +48,7 @@ Flag your method with `CommandAttribute`. The `string` of the `CommandAttribute`
 [Command("TestCommand")]
 ```
 
-The Command block should now look like the following.
+Your method should now look like the following.
 ```csharp
 [Command("TestCommand")]
 public async Task TestCommand()
