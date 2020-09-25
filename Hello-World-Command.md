@@ -43,7 +43,7 @@ public class Commands : ModuleBase<SocketCommandContext>
 }
 ```
 
-Flag your method with `CommandAttribute`. The `string` of the `CommandAttribute` will be the what the user will type in to call the function (not case sensitive). Later on we will can use this flag to change other attributes like `RunMode`.
+Flag your method with `CommandAttribute`. The `string` of the `CommandAttribute` will be the what the user will type in to call the function. Later on we will use this flag to change other attributes like `RunMode`.
 ```csharp
 [Command("TestCommand")]
 ```
