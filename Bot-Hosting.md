@@ -8,7 +8,7 @@ This method will just build a Linux executable application of your C# code. You 
 4. In the cmd prompt, it will tell you where the new folder "publish" was published.
 5. Copy the "publish" folder onto your Raspberry Pi.
 6. On your Raspberry Pi, open cmd prompt and navigate inside your "publish" folder.
-7. Run `chmod +x ./AppName` (replace"AppName" with the name of your application).
+7. Run `chmod +x ./AppName` (replace "AppName" with the name of your application).
 8. Run `./AppName` (replace "AppName" with the name of your application).
 
 # Windows Executable
