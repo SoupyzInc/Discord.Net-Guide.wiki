@@ -8,6 +8,8 @@
 
 [Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#start-up-file)
 
+[> Template Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#start-up-file/template-startup-file)
+
 [Hello World Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Foundation#hello-world)
 
 ## [Moderation Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Moderation-Bot)
