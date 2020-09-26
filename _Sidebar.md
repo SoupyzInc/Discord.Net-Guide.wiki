@@ -6,9 +6,9 @@
 
 [Creating A Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#creating-a-bot)
 
-[Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Start-Up-File)
+[Start Up File](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Foundation#start-up-file)
 
-[Hello World Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Hello-World-Command)
+[Hello World Command](https://github.com/SoupyzInc/Discord.Net-Guide/wiki/Foundation#hello-world)
 
 ## [Moderation Bot](https://github.com/SoupyzInc/Discord.NET-Guide/wiki/Moderation-Bot)
 
