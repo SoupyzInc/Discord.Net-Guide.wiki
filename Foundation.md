@@ -66,9 +66,7 @@ Create a separate file for our commands named `Commands.cs`.
 Here we will add our namespaces, these allow us access the libraries that we will need to make our commands
 ``` csharp
 using System;
-using System.Collections.Generic;
 using System.Threading.Tasks;
-using System.Linq;
 using Discord;
 using Discord.Commands;
 ```
@@ -76,9 +74,7 @@ using Discord.Commands;
 In our class declaration we need to inherit from `ModuleBase<SocketCommandContext>`. Our file is now set up and should look like the following.
 ```csharp
 using System;
-using System.Collections.Generic;
 using System.Threading.Tasks;
-using System.Linq;
 using Discord;
 using Discord.Commands;
 
